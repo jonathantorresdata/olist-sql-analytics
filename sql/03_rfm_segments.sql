@@ -1,6 +1,7 @@
 -- RFM segmentation: Recency (days since last order), Frequency (orders), Monetary (spend).
 -- Most people buy only once, so frequency splits "repeat" vs "one-time" and
 -- recency/monetary are scored 1-5 with NTILE (5 = best).
+-- customer_unique_id breaks ties so every run puts the same customers in the same bucket.
 WITH customer_orders AS (
     SELECT
         c.customer_unique_id,
@@ -25,8 +26,8 @@ rfm AS (
 scored AS (
     SELECT
         *,
-        NTILE(5) OVER (ORDER BY recency_days DESC) AS r_score,
-        NTILE(5) OVER (ORDER BY monetary)          AS m_score
+        NTILE(5) OVER (ORDER BY recency_days DESC, customer_unique_id) AS r_score,
+        NTILE(5) OVER (ORDER BY monetary, customer_unique_id)          AS m_score
     FROM rfm
 ),
 segmented AS (

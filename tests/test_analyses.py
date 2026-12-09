@@ -54,3 +54,8 @@ def test_state_logistics_only_large_samples():
     df = query("06_state_logistics")
     assert (df["orders"] >= 500).all()
     assert df["late_pct"].between(0, 100).all()
+
+
+def test_rfm_segments_are_deterministic():
+    """NTILE splits ties arbitrarily unless the ORDER BY has a tie-breaker: two runs must agree."""
+    assert query("03_rfm_segments").equals(query("03_rfm_segments"))

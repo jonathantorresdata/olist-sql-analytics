@@ -11,7 +11,7 @@ answered with SQL on DuckDB, checked with tests and turned into charts and recom
 |---|---|---|---|
 | 1 | How is revenue evolving? | Grew ~7x during 2017 (120k → ~1M BRL/month), then **flat in 2018** | Growth now has to come from existing customers, not only new ones |
 | 2 | Do new customers come back? | **Less than 1 %** buy again in any of the next 6 months; only 3 % ever repeat | Post-purchase emails and a second-order coupon |
-| 3 | Who are the valuable customers? | **14,020 "big spenders at risk"** (15 % of customers) made **29 % of revenue** and have not bought for ~400 days | First target for a win-back campaign |
+| 3 | Who are the valuable customers? | **14,010 "big spenders at risk"** (15 % of customers) made **29 % of revenue** and have not bought for ~400 days | First target for a win-back campaign |
 | 4 | Is revenue concentrated in a few categories? | No: it takes **18 of 74 categories** to reach 80 % | Category managers per group, not a single "hero" category |
 | 5 | Do late deliveries hurt reviews? | Early: 9 % bad reviews · 1-7 days late: **49 %** · 8+ days late: **80 %** | Delivery promise is the cheapest lever on reviews (see below) |
 | 6 | Where is logistics weakest? | Northern states wait up to **2.7x longer** than São Paulo (23.7 vs 8.7 days) and pay up to 26 % of the price in freight | Regional carriers or a warehouse in the Northeast |
