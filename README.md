@@ -1,5 +1,7 @@
 # Olist e-commerce: business analysis with SQL and Python
 
+[![CI](https://github.com/jonathantorresdata/olist-sql-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/jonathantorresdata/olist-sql-analytics/actions/workflows/ci.yml)
+
 Six business questions about a real Brazilian marketplace (Olist, ~100k orders, 2016-2018),
 answered with SQL on DuckDB, checked with tests and turned into charts and recommendations.
 
